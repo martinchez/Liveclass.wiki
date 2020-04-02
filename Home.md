@@ -1,0 +1,2 @@
+Welcome to the Liveclass wiki!
+I this project we are trying to come up with  a project that is going to be beneficial to the learning institution that is its going to be open source and will offer reliability in the system.. Where lessons can be administered in the online platform as well as leave a copy of what was fought so that learbels can late come to review in later dates if they were not able to access that time
